@@ -1,0 +1,23 @@
+.container{
+	background: Black;
+	padding: 40px;
+	text-align: center;
+	
+
+}
+
+.searchBar{
+	
+	text-align: center;
+	padding: 5px;
+}
+
+#searchBar:focus{
+
+	border: 2px solid greenyellow;
+	outline: none;
+	box-shadow: 0 0 20px greenyellow;
+
+}
+
+
